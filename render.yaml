@@ -18,6 +18,8 @@ services:
         sync: false
       - key: ADMIN_PASSWORD
         sync: false
+      - key: APP_URL # your Render URL, e.g. https://luxesphere.onrender.com (used in password-reset emails)
+        sync: false
       - key: GOOGLE_CLIENT_ID
         sync: false
       - key: VITE_GOOGLE_CLIENT_ID
