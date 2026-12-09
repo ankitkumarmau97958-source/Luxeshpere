@@ -17,6 +17,7 @@ import Empty from '../components/Empty';
 import ProductQuestions from '../components/ProductQuestions';
 import NotifyMe from '../components/NotifyMe';
 import RecentlyViewed from '../components/RecentlyViewed';
+import { imgUrl } from '../utils/images';
 import { addRecentlyViewed } from '../utils/recent';
 
 function ReviewForm({ product, existing, onSaved }) {
@@ -200,14 +201,14 @@ export default function ProductPage() {
           <div>
             <Stage3D className="lx-pdp-stage" max={10}>
               {product.images[active]
-                ? <img key={active} className="hero-product" src={product.images[active]} alt={product.name} />
+                ? <img key={active} className="hero-product" src={imgUrl(product.images[active], 1000)} alt={product.name} />
                 : <ProductImage alt={product.name} />}
             </Stage3D>
             {product.images.length > 1 && (
               <div className="lx-thumbs">
                 {product.images.map((src, i) => (
                   <button type="button" key={src} aria-current={i === active} aria-label={`Show image ${i + 1}`} onClick={() => setActive(i)}>
-                    <img src={src} alt="" />
+                    <img src={imgUrl(src, 160)} alt="" />
                   </button>
                 ))}
               </div>

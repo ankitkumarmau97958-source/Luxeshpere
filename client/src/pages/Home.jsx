@@ -10,6 +10,7 @@ import Stage3D from '../components/Stage3D';
 import Stars from '../components/Stars';
 import { HERO_PERKS } from '../components/StoreLayout';
 import RecentlyViewed from '../components/RecentlyViewed';
+import { imgUrl } from '../utils/images';
 
 const pad = (n) => String(n).padStart(2, '0');
 
@@ -93,7 +94,7 @@ function Hero({ spotlight }) {
               </>
             }
           >
-            {current && <img key={current._id} className="hero-product" src={current.images?.[0]} alt={current.name} />}
+            {current && <img key={current._id} className="hero-product" src={imgUrl(current.images?.[0], 900)} alt={current.name} />}
           </Stage3D>
         </div>
       </div>
@@ -216,7 +217,7 @@ export default function Home() {
               {categories.map((c) => (
                 <Link to={`/shop?category=${c.slug}`} className="lx-cat" key={c._id}>
                   <span className="thumb3d">
-                    {c.image ? <img src={c.image} alt="" loading="lazy" /> : <strong className="gold-text" style={{ fontSize: 32 }}>{c.name[0]}</strong>}
+                    {c.image ? <img src={imgUrl(c.image, 200)} alt="" loading="lazy" /> : <strong className="gold-text" style={{ fontSize: 32 }}>{c.name[0]}</strong>}
                   </span>
                   <strong>{c.name}</strong>
                   <span>{c.productCount} products</span>

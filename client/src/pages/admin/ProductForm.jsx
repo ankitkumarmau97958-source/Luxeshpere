@@ -5,28 +5,7 @@ import api, { errorMessage } from '../../utils/api';
 import { formatPrice } from '../../utils/format';
 import { useToast } from '../../context/ToastContext';
 import Spinner from '../../components/Spinner';
-
-// Downscale an uploaded image to keep the database light (max 900px, JPEG ~80%).
-const fileToDataUrl = (file) =>
-  new Promise((resolve, reject) => {
-    const img = new Image();
-    const reader = new FileReader();
-    reader.onload = () => { img.src = reader.result; };
-    reader.onerror = reject;
-    img.onload = () => {
-      const scale = Math.min(1, 900 / Math.max(img.width, img.height));
-      const canvas = document.createElement('canvas');
-      canvas.width = Math.round(img.width * scale);
-      canvas.height = Math.round(img.height * scale);
-      const ctx = canvas.getContext('2d');
-      ctx.fillStyle = '#fff';
-      ctx.fillRect(0, 0, canvas.width, canvas.height);
-      ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-      resolve(canvas.toDataURL('image/jpeg', 0.8));
-    };
-    img.onerror = () => reject(new Error('Not a valid image'));
-    reader.readAsDataURL(file);
-  });
+import { uploadImages } from '../../utils/images';
 
 const EMPTY = { name: '', brand: '', description: '', category: '', price: '', discount: 0, countInStock: '', images: [], isFeatured: false };
 
@@ -40,6 +19,7 @@ export default function ProductForm() {
   const [imageUrl, setImageUrl] = useState('');
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
+  const [uploading, setUploading] = useState(false);
 
   useEffect(() => {
     document.title = `${isEdit ? 'Edit' : 'Add'} product | LuxeSphere Admin`;
@@ -66,11 +46,15 @@ export default function ProductForm() {
   const upload = async (e) => {
     const files = [...e.target.files];
     e.target.value = '';
+    if (files.length === 0) return;
+    setUploading(true);
     try {
-      const urls = await Promise.all(files.slice(0, 6).map(fileToDataUrl));
+      const urls = await uploadImages(files.slice(0, 6));
       setForm((f) => ({ ...f, images: [...f.images, ...urls] }));
     } catch (err) {
-      notify(err.message, 'error');
+      notify(errorMessage(err, err.message), 'error');
+    } finally {
+      setUploading(false);
     }
   };
 
@@ -124,8 +108,8 @@ export default function ProductForm() {
             <section className="card">
               <h2 style={{ fontSize: 17 }}>Images *</h2>
               <div className="row wrap">
-                <label className="btn btn-outline" htmlFor="f-files"><FiUpload aria-hidden="true" /> Upload images</label>
-                <input id="f-files" type="file" accept="image/*" multiple onChange={upload} className="sr-only" />
+                <label className="btn btn-outline" htmlFor="f-files" aria-disabled={uploading}><FiUpload aria-hidden="true" /> {uploading ? 'Uploading…' : 'Upload images'}</label>
+                <input id="f-files" type="file" accept="image/*" multiple onChange={upload} className="sr-only" disabled={uploading} />
                 <span className="muted">or</span>
                 <div className="row grow" style={{ minWidth: 260 }}>
                   <label htmlFor="f-url" className="sr-only">Image URL</label>

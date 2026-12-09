@@ -23,7 +23,7 @@ app.use(
         'img-src': ["'self'", 'data:', 'blob:', 'https:'],
         'script-src': ["'self'", 'https://accounts.google.com'],
         'frame-src': ["'self'", 'https://accounts.google.com'],
-        'connect-src': ["'self'", 'https://accounts.google.com'],
+        'connect-src': ["'self'", 'https://accounts.google.com', 'https://api.cloudinary.com'],
         'style-src': ["'self'", "'unsafe-inline'", 'https://accounts.google.com']
       }
     },

@@ -20,6 +20,8 @@ services:
         sync: false
       - key: APP_URL # your Render URL, e.g. https://luxesphere.onrender.com (used in password-reset emails)
         sync: false
+      - key: CLOUDINARY_URL # cloudinary://<api_key>:<api_secret>@<cloud_name> (admin image uploads)
+        sync: false
       - key: GOOGLE_CLIENT_ID
         sync: false
       - key: VITE_GOOGLE_CLIENT_ID
