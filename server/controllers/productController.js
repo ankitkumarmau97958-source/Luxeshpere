@@ -22,6 +22,18 @@ const SORTS = {
 const EDITABLE = ['name', 'description', 'brand', 'category', 'price', 'discount', 'countInStock', 'images', 'isFeatured'];
 const pickEditable = (body) => Object.fromEntries(EDITABLE.filter((k) => body[k] !== undefined).map((k) => [k, body[k]]));
 
+// Lists and cards never show reviews or the long description, so they are not sent.
+const LIST_FIELDS = '-reviews -description';
+
+// .lean() returns plain objects (much cheaper than Mongoose documents) but skips the schema's virtuals,
+// so add the ones the shop uses here. Keep in step with models/Product.js.
+const withVirtuals = (p) => ({
+  ...p,
+  id: String(p._id),
+  finalPrice: Math.round(p.price * (1 - (p.discount || 0) / 100)),
+  inStock: p.countInStock > 0
+});
+
 const ensureCategory = async (id) => {
   if (id === undefined) return;
   if (!isId(id) || !(await Category.exists({ _id: id }))) throw new ApiError(400, 'Category does not exist');
@@ -34,10 +46,6 @@ exports.getProducts = async (req, res) => {
   const limit = Math.min(MAX_LIMIT, Math.max(1, parseInt(req.query.limit, 10) || 12));
 
   const filter = {};
-  if (search) {
-    const rx = new RegExp(escapeRegex(String(search).trim()), 'i');
-    filter.$or = [{ name: rx }, { brand: rx }];
-  }
   if (category) {
     if (isId(category)) filter.category = category;
     else {
@@ -55,17 +63,35 @@ exports.getProducts = async (req, res) => {
   if (featured === 'true') filter.isFeatured = true;
   if (onSale === 'true') filter.discount = { $gt: 0 };
 
-  const [products, total] = await Promise.all([
-    Product.find(filter)
-      .select('-reviews')
+  // Search: whole words go through the text index (fast at any catalogue size); the name/brand regex
+  // keeps results limited to those fields. Partial words ("pix" for Pixel) find nothing in the text
+  // index, so only then do we fall back to a regex scan.
+  let where = filter;
+  let total;
+  if (search) {
+    const term = String(search).trim();
+    const rx = new RegExp(escapeRegex(term), 'i');
+    const byNameOrBrand = { $or: [{ name: rx }, { brand: rx }] };
+    const words = term.replace(/["\-]/g, ' ').trim();
+    if (words) {
+      where = { ...filter, $text: { $search: words }, ...byNameOrBrand };
+      total = await Product.countDocuments(where);
+    }
+    if (!total) where = { ...filter, ...byNameOrBrand };
+  }
+
+  const [products, count] = await Promise.all([
+    Product.find(where)
+      .select(LIST_FIELDS)
       .populate('category', 'name slug')
       .sort(SORTS[sort] || SORTS.newest)
       .skip((page - 1) * limit)
-      .limit(limit),
-    Product.countDocuments(filter)
+      .limit(limit)
+      .lean(),
+    total === undefined || total === 0 ? Product.countDocuments(where) : total
   ]);
 
-  res.json({ success: true, products, total, page, limit, totalPages: Math.ceil(total / limit) });
+  res.json({ success: true, products: products.map(withVirtuals), total: count, page, limit, totalPages: Math.ceil(count / limit) });
 };
 
 const findByIdOrSlug = (idOrSlug) =>
@@ -73,14 +99,15 @@ const findByIdOrSlug = (idOrSlug) =>
 
 // GET /api/products/:id  (id or slug)
 exports.getProduct = async (req, res) => {
-  const product = await findByIdOrSlug(req.params.id).populate('category', 'name slug');
+  const product = await findByIdOrSlug(req.params.id).populate('category', 'name slug').lean();
   if (!product) throw new ApiError(404, 'Product not found');
   product.reviews.sort((a, b) => b.createdAt - a.createdAt);
   const related = await Product.find({ category: product.category?._id, _id: { $ne: product._id } })
-    .select('-reviews')
+    .select(LIST_FIELDS)
     .sort({ rating: -1 })
-    .limit(8);
-  res.json({ success: true, product, related });
+    .limit(8)
+    .lean();
+  res.json({ success: true, product: withVirtuals(product), related: related.map(withVirtuals) });
 };
 
 exports.createProduct = async (req, res) => {

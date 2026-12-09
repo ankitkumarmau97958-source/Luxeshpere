@@ -4,10 +4,11 @@ const q = require('../controllers/questionController');
 const alerts = require('../controllers/stockAlertController');
 const { protect, optionalAuth, adminOnly } = require('../middleware/authMiddleware');
 const { asyncHandler: h } = require('../middleware/errorMiddleware');
+const { cached } = require('../utils/cache');
 
-router.get('/', h(c.getProducts));
-router.get('/reviews/latest', h(c.getLatestReviews));
-router.get('/:id', h(c.getProduct));
+router.get('/', cached(60), h(c.getProducts));
+router.get('/reviews/latest', cached(300), h(c.getLatestReviews));
+router.get('/:id', cached(60), h(c.getProduct));
 router.post('/', protect, adminOnly, h(c.createProduct));
 router.post('/:id/reviews', protect, h(c.addReview));
 router.delete('/:id/reviews/:reviewId', protect, h(c.deleteReview));

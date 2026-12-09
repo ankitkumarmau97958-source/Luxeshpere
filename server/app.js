@@ -8,6 +8,7 @@ const compression = require('compression');
 const rateLimit = require('express-rate-limit');
 
 const { notFound, errorHandler } = require('./middleware/errorMiddleware');
+const { clearOnWrite } = require('./utils/cache');
 
 const app = express();
 const isTest = process.env.NODE_ENV === 'test';
@@ -46,6 +47,9 @@ if (!isTest) {
     rateLimit({ windowMs: 15 * 60 * 1000, limit: 60, standardHeaders: true, legacyHeaders: false })
   );
 }
+
+// Any successful write (new order, admin edit, review...) empties the public response cache.
+app.use('/api', clearOnWrite);
 
 app.get('/api/health', (req, res) => res.json({ success: true, message: 'LuxeSphere API is running' }));
 
