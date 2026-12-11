@@ -9,9 +9,9 @@
   "rating": 2.8,
   "countInStock": 25,
   "images": [
-   "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/1.webp",
-   "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/2.webp",
-   "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/3.webp"
+   "/img/products/smartphones/iphone-5s/1.webp",
+   "/img/products/smartphones/iphone-5s/2.webp",
+   "/img/products/smartphones/iphone-5s/3.webp"
   ]
  },
  {
@@ -24,9 +24,9 @@
   "rating": 3.4,
   "countInStock": 60,
   "images": [
-   "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/1.webp",
-   "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/2.webp",
-   "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/3.webp"
+   "/img/products/smartphones/iphone-6/1.webp",
+   "/img/products/smartphones/iphone-6/2.webp",
+   "/img/products/smartphones/iphone-6/3.webp"
   ]
  },
  {
@@ -39,9 +39,9 @@
   "rating": 4.1,
   "countInStock": 56,
   "images": [
-   "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/1.webp",
-   "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/2.webp",
-   "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/3.webp"
+   "/img/products/smartphones/iphone-13-pro/1.webp",
+   "/img/products/smartphones/iphone-13-pro/2.webp",
+   "/img/products/smartphones/iphone-13-pro/3.webp"
   ]
  },
  {
@@ -54,9 +54,9 @@
   "rating": 2.5,
   "countInStock": 37,
   "images": [
-   "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/1.webp",
-   "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/2.webp",
-   "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/3.webp"
+   "/img/products/smartphones/iphone-x/1.webp",
+   "/img/products/smartphones/iphone-x/2.webp",
+   "/img/products/smartphones/iphone-x/3.webp"
   ]
  },
  {
@@ -69,9 +69,9 @@
   "rating": 3.9,
   "countInStock": 19,
   "images": [
-   "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/1.webp",
-   "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/2.webp",
-   "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/3.webp"
+   "/img/products/smartphones/oppo-a57/1.webp",
+   "/img/products/smartphones/oppo-a57/2.webp",
+   "/img/products/smartphones/oppo-a57/3.webp"
   ]
  },
  {
@@ -84,9 +84,9 @@
   "rating": 3.7,
   "countInStock": 24,
   "images": [
-   "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/1.webp",
-   "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/2.webp",
-   "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/3.webp"
+   "/img/products/laptops/apple-macbook-pro-14-inch-space-grey/1.webp",
+   "/img/products/laptops/apple-macbook-pro-14-inch-space-grey/2.webp",
+   "/img/products/laptops/apple-macbook-pro-14-inch-space-grey/3.webp"
   ]
  },
  {
@@ -99,9 +99,9 @@
   "rating": 4,
   "countInStock": 45,
   "images": [
-   "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/1.webp",
-   "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/2.webp",
-   "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/3.webp"
+   "/img/products/laptops/asus-zenbook-pro-dual-screen-laptop/1.webp",
+   "/img/products/laptops/asus-zenbook-pro-dual-screen-laptop/2.webp",
+   "/img/products/laptops/asus-zenbook-pro-dual-screen-laptop/3.webp"
   ]
  },
  {
@@ -114,9 +114,9 @@
   "rating": 5,
   "countInStock": 75,
   "images": [
-   "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/1.webp",
-   "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/2.webp",
-   "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/3.webp"
+   "/img/products/laptops/huawei-matebook-x-pro/1.webp",
+   "/img/products/laptops/huawei-matebook-x-pro/2.webp",
+   "/img/products/laptops/huawei-matebook-x-pro/3.webp"
   ]
  },
  {
@@ -129,9 +129,9 @@
   "rating": 2.9,
   "countInStock": 40,
   "images": [
-   "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/1.webp",
-   "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/2.webp",
-   "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/3.webp"
+   "/img/products/laptops/lenovo-yoga-920/1.webp",
+   "/img/products/laptops/lenovo-yoga-920/2.webp",
+   "/img/products/laptops/lenovo-yoga-920/3.webp"
   ]
  },
  {
@@ -144,9 +144,9 @@
   "rating": 2.7,
   "countInStock": 74,
   "images": [
-   "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/1.webp",
-   "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/2.webp",
-   "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/3.webp"
+   "/img/products/laptops/new-dell-xps-13-9300-laptop/1.webp",
+   "/img/products/laptops/new-dell-xps-13-9300-laptop/2.webp",
+   "/img/products/laptops/new-dell-xps-13-9300-laptop/3.webp"
   ]
  },
  {
@@ -159,9 +159,9 @@
   "rating": 4.2,
   "countInStock": 32,
   "images": [
-   "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/1.webp",
-   "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/2.webp",
-   "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/3.webp"
+   "/img/products/mens-watches/brown-leather-belt-watch/1.webp",
+   "/img/products/mens-watches/brown-leather-belt-watch/2.webp",
+   "/img/products/mens-watches/brown-leather-belt-watch/3.webp"
   ]
  },
  {
@@ -174,9 +174,9 @@
   "rating": 3.9,
   "countInStock": 100,
   "images": [
-   "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/1.webp",
-   "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/2.webp",
-   "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/3.webp"
+   "/img/products/mens-watches/longines-master-collection/1.webp",
+   "/img/products/mens-watches/longines-master-collection/2.webp",
+   "/img/products/mens-watches/longines-master-collection/3.webp"
   ]
  },
  {
@@ -189,9 +189,9 @@
   "rating": 5,
   "countInStock": 40,
   "images": [
-   "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/1.webp",
-   "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/2.webp",
-   "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/3.webp"
+   "/img/products/mens-watches/rolex-cellini-date-black-dial/1.webp",
+   "/img/products/mens-watches/rolex-cellini-date-black-dial/2.webp",
+   "/img/products/mens-watches/rolex-cellini-date-black-dial/3.webp"
   ]
  },
  {
@@ -204,9 +204,9 @@
   "rating": 2.6,
   "countInStock": 36,
   "images": [
-   "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/1.webp",
-   "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/2.webp",
-   "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/3.webp"
+   "/img/products/mens-watches/rolex-cellini-moonphase/1.webp",
+   "/img/products/mens-watches/rolex-cellini-moonphase/2.webp",
+   "/img/products/mens-watches/rolex-cellini-moonphase/3.webp"
   ]
  },
  {
@@ -219,9 +219,9 @@
   "rating": 3.7,
   "countInStock": 86,
   "images": [
-   "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/1.webp",
-   "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/2.webp",
-   "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/3.webp"
+   "/img/products/mens-watches/rolex-datejust/1.webp",
+   "/img/products/mens-watches/rolex-datejust/2.webp",
+   "/img/products/mens-watches/rolex-datejust/3.webp"
   ]
  },
  {
@@ -234,9 +234,9 @@
   "rating": 2.9,
   "countInStock": 76,
   "images": [
-   "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/1.webp",
-   "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/2.webp",
-   "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/3.webp"
+   "/img/products/womens-bags/blue-womens-handbag/1.webp",
+   "/img/products/womens-bags/blue-womens-handbag/2.webp",
+   "/img/products/womens-bags/blue-womens-handbag/3.webp"
   ]
  },
  {
@@ -249,9 +249,9 @@
   "rating": 4.9,
   "countInStock": 99,
   "images": [
-   "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/1.webp",
-   "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/2.webp",
-   "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/3.webp"
+   "/img/products/womens-bags/heshe-womens-leather-bag/1.webp",
+   "/img/products/womens-bags/heshe-womens-leather-bag/2.webp",
+   "/img/products/womens-bags/heshe-womens-leather-bag/3.webp"
   ]
  },
  {
@@ -264,9 +264,9 @@
   "rating": 2.7,
   "countInStock": 75,
   "images": [
-   "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/1.webp",
-   "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/2.webp",
-   "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/3.webp"
+   "/img/products/womens-bags/prada-women-bag/1.webp",
+   "/img/products/womens-bags/prada-women-bag/2.webp",
+   "/img/products/womens-bags/prada-women-bag/3.webp"
   ]
  },
  {
@@ -279,9 +279,9 @@
   "rating": 3.4,
   "countInStock": 39,
   "images": [
-   "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/1.webp",
-   "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/2.webp",
-   "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/3.webp"
+   "/img/products/womens-bags/white-faux-leather-backpack/1.webp",
+   "/img/products/womens-bags/white-faux-leather-backpack/2.webp",
+   "/img/products/womens-bags/white-faux-leather-backpack/3.webp"
   ]
  },
  {
@@ -294,9 +294,9 @@
   "rating": 2.9,
   "countInStock": 11,
   "images": [
-   "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/1.webp",
-   "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/2.webp",
-   "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/3.webp"
+   "/img/products/womens-bags/women-handbag-black/1.webp",
+   "/img/products/womens-bags/women-handbag-black/2.webp",
+   "/img/products/womens-bags/women-handbag-black/3.webp"
   ]
  },
  {
@@ -309,9 +309,9 @@
   "rating": 4.4,
   "countInStock": 29,
   "images": [
-   "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/1.webp",
-   "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/2.webp",
-   "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/3.webp"
+   "/img/products/fragrances/calvin-klein-ck-one/1.webp",
+   "/img/products/fragrances/calvin-klein-ck-one/2.webp",
+   "/img/products/fragrances/calvin-klein-ck-one/3.webp"
   ]
  },
  {
@@ -324,9 +324,9 @@
   "rating": 4.3,
   "countInStock": 58,
   "images": [
-   "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/1.webp",
-   "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/2.webp",
-   "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/3.webp"
+   "/img/products/fragrances/chanel-coco-noir-eau-de/1.webp",
+   "/img/products/fragrances/chanel-coco-noir-eau-de/2.webp",
+   "/img/products/fragrances/chanel-coco-noir-eau-de/3.webp"
   ]
  },
  {
@@ -339,9 +339,9 @@
   "rating": 3.8,
   "countInStock": 98,
   "images": [
-   "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/1.webp",
-   "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/2.webp",
-   "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/3.webp"
+   "/img/products/fragrances/dior-jadore/1.webp",
+   "/img/products/fragrances/dior-jadore/2.webp",
+   "/img/products/fragrances/dior-jadore/3.webp"
   ]
  },
  {
@@ -354,9 +354,9 @@
   "rating": 4,
   "countInStock": 4,
   "images": [
-   "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/1.webp",
-   "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/2.webp",
-   "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/3.webp"
+   "/img/products/fragrances/dolce-shine-eau-de/1.webp",
+   "/img/products/fragrances/dolce-shine-eau-de/2.webp",
+   "/img/products/fragrances/dolce-shine-eau-de/3.webp"
   ]
  },
  {
@@ -369,9 +369,9 @@
   "rating": 2.7,
   "countInStock": 91,
   "images": [
-   "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/1.webp",
-   "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/2.webp",
-   "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/3.webp"
+   "/img/products/fragrances/gucci-bloom-eau-de/1.webp",
+   "/img/products/fragrances/gucci-bloom-eau-de/2.webp",
+   "/img/products/fragrances/gucci-bloom-eau-de/3.webp"
   ]
  },
  {
@@ -384,9 +384,9 @@
   "rating": 4.4,
   "countInStock": 60,
   "images": [
-   "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/1.webp",
-   "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/2.webp",
-   "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/3.webp"
+   "/img/products/sunglasses/black-sun-glasses/1.webp",
+   "/img/products/sunglasses/black-sun-glasses/2.webp",
+   "/img/products/sunglasses/black-sun-glasses/3.webp"
   ]
  },
  {
@@ -399,9 +399,9 @@
   "rating": 3.9,
   "countInStock": 1,
   "images": [
-   "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/1.webp",
-   "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/2.webp",
-   "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/3.webp"
+   "/img/products/sunglasses/classic-sun-glasses/1.webp",
+   "/img/products/sunglasses/classic-sun-glasses/2.webp",
+   "/img/products/sunglasses/classic-sun-glasses/3.webp"
   ]
  },
  {
@@ -414,9 +414,9 @@
   "rating": 4.6,
   "countInStock": 24,
   "images": [
-   "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/1.webp",
-   "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/2.webp",
-   "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/3.webp"
+   "/img/products/sunglasses/green-and-black-glasses/1.webp",
+   "/img/products/sunglasses/green-and-black-glasses/2.webp",
+   "/img/products/sunglasses/green-and-black-glasses/3.webp"
   ]
  },
  {
@@ -429,9 +429,9 @@
   "rating": 2.8,
   "countInStock": 86,
   "images": [
-   "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/1.webp",
-   "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/2.webp",
-   "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/3.webp"
+   "/img/products/sunglasses/party-glasses/1.webp",
+   "/img/products/sunglasses/party-glasses/2.webp",
+   "/img/products/sunglasses/party-glasses/3.webp"
   ]
  },
  {
@@ -444,9 +444,9 @@
   "rating": 3,
   "countInStock": 27,
   "images": [
-   "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/1.webp",
-   "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/2.webp",
-   "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/3.webp"
+   "/img/products/sunglasses/sunglasses/1.webp",
+   "/img/products/sunglasses/sunglasses/2.webp",
+   "/img/products/sunglasses/sunglasses/3.webp"
   ]
  },
  {
@@ -459,9 +459,9 @@
   "rating": 3.6,
   "countInStock": 38,
   "images": [
-   "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/1.webp",
-   "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/2.webp",
-   "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/3.webp"
+   "/img/products/mens-shirts/blue--black-check-shirt/1.webp",
+   "/img/products/mens-shirts/blue--black-check-shirt/2.webp",
+   "/img/products/mens-shirts/blue--black-check-shirt/3.webp"
   ]
  },
  {
@@ -474,9 +474,9 @@
   "rating": 3.2,
   "countInStock": 90,
   "images": [
-   "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/1.webp",
-   "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/2.webp",
-   "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/3.webp"
+   "/img/products/mens-shirts/gigabyte-aorus-men-tshirt/1.webp",
+   "/img/products/mens-shirts/gigabyte-aorus-men-tshirt/2.webp",
+   "/img/products/mens-shirts/gigabyte-aorus-men-tshirt/3.webp"
   ]
  },
  {
@@ -489,9 +489,9 @@
   "rating": 3.5,
   "countInStock": 82,
   "images": [
-   "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/1.webp",
-   "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/2.webp",
-   "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/3.webp"
+   "/img/products/mens-shirts/man-plaid-shirt/1.webp",
+   "/img/products/mens-shirts/man-plaid-shirt/2.webp",
+   "/img/products/mens-shirts/man-plaid-shirt/3.webp"
   ]
  },
  {
@@ -504,9 +504,9 @@
   "rating": 2.9,
   "countInStock": 2,
   "images": [
-   "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/1.webp",
-   "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/2.webp",
-   "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/3.webp"
+   "/img/products/mens-shirts/man-short-sleeve-shirt/1.webp",
+   "/img/products/mens-shirts/man-short-sleeve-shirt/2.webp",
+   "/img/products/mens-shirts/man-short-sleeve-shirt/3.webp"
   ]
  },
  {
@@ -519,9 +519,9 @@
   "rating": 2.7,
   "countInStock": 95,
   "images": [
-   "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/1.webp",
-   "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/2.webp",
-   "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/3.webp"
+   "/img/products/mens-shirts/men-check-shirt/1.webp",
+   "/img/products/mens-shirts/men-check-shirt/2.webp",
+   "/img/products/mens-shirts/men-check-shirt/3.webp"
   ]
  },
  {
@@ -534,9 +534,9 @@
   "rating": 3.6,
   "countInStock": 25,
   "images": [
-   "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/1.webp",
-   "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/2.webp",
-   "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/3.webp"
+   "/img/products/womens-dresses/black-womens-gown/1.webp",
+   "/img/products/womens-dresses/black-womens-gown/2.webp",
+   "/img/products/womens-dresses/black-womens-gown/3.webp"
   ]
  },
  {
@@ -549,9 +549,9 @@
   "rating": 3.1,
   "countInStock": 30,
   "images": [
-   "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/1.webp",
-   "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/2.webp",
-   "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/3.webp"
+   "/img/products/womens-dresses/corset-leather-with-skirt/1.webp",
+   "/img/products/womens-dresses/corset-leather-with-skirt/2.webp",
+   "/img/products/womens-dresses/corset-leather-with-skirt/3.webp"
   ]
  },
  {
@@ -564,9 +564,9 @@
   "rating": 4.5,
   "countInStock": 33,
   "images": [
-   "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/1.webp",
-   "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/2.webp",
-   "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/3.webp"
+   "/img/products/womens-dresses/corset-with-black-skirt/1.webp",
+   "/img/products/womens-dresses/corset-with-black-skirt/2.webp",
+   "/img/products/womens-dresses/corset-with-black-skirt/3.webp"
   ]
  },
  {
@@ -579,9 +579,9 @@
   "rating": 4.9,
   "countInStock": 6,
   "images": [
-   "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/1.webp",
-   "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/2.webp",
-   "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/3.webp"
+   "/img/products/womens-dresses/dress-pea/1.webp",
+   "/img/products/womens-dresses/dress-pea/2.webp",
+   "/img/products/womens-dresses/dress-pea/3.webp"
   ]
  },
  {
@@ -594,9 +594,9 @@
   "rating": 4.5,
   "countInStock": 62,
   "images": [
-   "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/1.webp",
-   "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/2.webp",
-   "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/3.webp"
+   "/img/products/womens-dresses/marni-red--black-suit/1.webp",
+   "/img/products/womens-dresses/marni-red--black-suit/2.webp",
+   "/img/products/womens-dresses/marni-red--black-suit/3.webp"
   ]
  },
  {
@@ -609,9 +609,9 @@
   "rating": 4.8,
   "countInStock": 88,
   "images": [
-   "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/1.webp",
-   "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/2.webp",
-   "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/3.webp"
+   "/img/products/furniture/annibale-colombo-bed/1.webp",
+   "/img/products/furniture/annibale-colombo-bed/2.webp",
+   "/img/products/furniture/annibale-colombo-bed/3.webp"
   ]
  },
  {
@@ -624,9 +624,9 @@
   "rating": 3.9,
   "countInStock": 60,
   "images": [
-   "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/1.webp",
-   "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/2.webp",
-   "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/3.webp"
+   "/img/products/furniture/annibale-colombo-sofa/1.webp",
+   "/img/products/furniture/annibale-colombo-sofa/2.webp",
+   "/img/products/furniture/annibale-colombo-sofa/3.webp"
   ]
  },
  {
@@ -639,9 +639,9 @@
   "rating": 2.9,
   "countInStock": 64,
   "images": [
-   "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/1.webp",
-   "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/2.webp",
-   "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/3.webp"
+   "/img/products/furniture/bedside-table-african-cherry/1.webp",
+   "/img/products/furniture/bedside-table-african-cherry/2.webp",
+   "/img/products/furniture/bedside-table-african-cherry/3.webp"
   ]
  },
  {
@@ -654,9 +654,9 @@
   "rating": 4.9,
   "countInStock": 26,
   "images": [
-   "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/1.webp",
-   "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/2.webp",
-   "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/3.webp"
+   "/img/products/furniture/knoll-saarinen-executive-conference-chair/1.webp",
+   "/img/products/furniture/knoll-saarinen-executive-conference-chair/2.webp",
+   "/img/products/furniture/knoll-saarinen-executive-conference-chair/3.webp"
   ]
  },
  {
@@ -669,9 +669,9 @@
   "rating": 3.6,
   "countInStock": 7,
   "images": [
-   "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/1.webp",
-   "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/2.webp",
-   "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/3.webp"
+   "/img/products/furniture/wooden-bathroom-sink-with-mirror/1.webp",
+   "/img/products/furniture/wooden-bathroom-sink-with-mirror/2.webp",
+   "/img/products/furniture/wooden-bathroom-sink-with-mirror/3.webp"
   ]
  },
  {
@@ -684,7 +684,7 @@
   "rating": 3.3,
   "countInStock": 37,
   "images": [
-   "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/1.webp"
+   "/img/products/kitchen-accessories/bamboo-spatula/1.webp"
   ]
  },
  {
@@ -697,8 +697,8 @@
   "rating": 4.5,
   "countInStock": 75,
   "images": [
-   "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/1.webp",
-   "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/2.webp"
+   "/img/products/kitchen-accessories/black-aluminium-cup/1.webp",
+   "/img/products/kitchen-accessories/black-aluminium-cup/2.webp"
   ]
  },
  {
@@ -711,7 +711,7 @@
   "rating": 3.9,
   "countInStock": 73,
   "images": [
-   "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/1.webp"
+   "/img/products/kitchen-accessories/black-whisk/1.webp"
   ]
  },
  {
@@ -724,9 +724,9 @@
   "rating": 4.6,
   "countInStock": 9,
   "images": [
-   "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/1.webp",
-   "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/2.webp",
-   "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/3.webp"
+   "/img/products/kitchen-accessories/boxed-blender/1.webp",
+   "/img/products/kitchen-accessories/boxed-blender/2.webp",
+   "/img/products/kitchen-accessories/boxed-blender/3.webp"
   ]
  },
  {
@@ -739,7 +739,7 @@
   "rating": 4.1,
   "countInStock": 40,
   "images": [
-   "https://cdn.dummyjson.com/product-images/kitchen-accessories/carbon-steel-wok/1.webp"
+   "/img/products/kitchen-accessories/carbon-steel-wok/1.webp"
   ]
  }
 ]

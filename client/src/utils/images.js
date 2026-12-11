@@ -2,10 +2,19 @@ import api from './api';
 
 const CLD_UPLOAD = /^(https:\/\/res\.cloudinary\.com\/[^/]+\/image\/upload\/)(?!(?:[a-z]{1,3}_[^/]*,?)+\/)(.*)$/;
 
+// Demo images used to come from cdn.dummyjson.com; the app now serves its own copies. Old links
+// (e.g. in a cart saved in the browser) are mapped here. Keep in step with server/utils/localImages.js.
+const DEMO = /^https?:\/\/cdn\.dummyjson\.com\/product-images\/(.+)$/i;
+export const localImage = (src) => {
+  const m = typeof src === 'string' && DEMO.exec(src);
+  return m ? `/img/products/${m[1].toLowerCase().replace(/[^a-z0-9/._-]/g, '')}` : src;
+};
+
 // For Cloudinary images, ask the CDN for a resized copy in the best format the browser supports
 // (WebP/AVIF) at automatic quality. Any other URL is returned unchanged.
 export function imgUrl(src, width = 600) {
   if (!src || typeof src !== 'string') return src;
+  if (DEMO.test(src)) return localImage(src);
   const m = CLD_UPLOAD.exec(src);
   if (!m) return src;
   return `${m[1]}f_auto,q_auto,c_limit,w_${Math.round(width)}/${m[2]}`;
