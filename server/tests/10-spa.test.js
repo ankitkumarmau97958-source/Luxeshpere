@@ -28,6 +28,18 @@ describe('Feature 10: serving the React app from the API server', () => {
     expect(res.text).toBe('console.log(1)');
   });
 
+  it('answers a missing build file with a 404, not the HTML page (old tabs after a deploy)', async () => {
+    for (const url of ['/assets/Checkout-OLD123.js', '/assets/old.css', '/img/products/nope.webp']) {
+      const res = await api().get(url);
+      expect(res.status).toBe(404);
+      expect(res.text).not.toContain('<title>LuxeSphere</title>');
+    }
+  });
+
+  it('tells browsers to revalidate the page itself', async () => {
+    expect((await api().get('/checkout')).headers['cache-control']).toBe('no-cache');
+  });
+
   it('keeps unknown API routes as JSON 404s (not the HTML page)', async () => {
     const res = await api().get('/api/does-not-exist');
     expect(res.status).toBe(404);

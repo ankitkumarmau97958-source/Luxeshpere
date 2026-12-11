@@ -73,6 +73,11 @@ if (fs.existsSync(clientDist)) {
   // (A middleware rather than app.get('*'): Express 5 no longer accepts '*' as a path.)
   app.use((req, res, next) => {
     if (req.method !== 'GET' && req.method !== 'HEAD') return next();
+    // A missing file (e.g. an old build's /assets/Checkout-abc.js) must be a real 404, not the HTML page,
+    // so the browser reports a load error the app can recover from.
+    if (req.path.startsWith('/assets/') || /\.(js|mjs|css|map|json|png|jpe?g|gif|webp|avif|svg|ico|woff2?|ttf|txt|xml)$/i.test(req.path)) return next();
+    // Always revalidate the page itself so visitors pick up a new deploy straight away.
+    res.set('Cache-Control', 'no-cache');
     res.sendFile(path.join(clientDist, 'index.html'));
   });
 }

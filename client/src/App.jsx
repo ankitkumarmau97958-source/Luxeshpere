@@ -1,5 +1,7 @@
-import { lazy, Suspense } from 'react';
-import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import { Suspense } from 'react';
+import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
+import lazyPage from './utils/lazyPage';
+import ErrorBoundary from './components/ErrorBoundary';
 import { ThemeProvider } from './context/ThemeContext';
 import { ToastProvider } from './context/ToastContext';
 import { AuthProvider } from './context/AuthContext';
@@ -17,24 +19,30 @@ import Register from './pages/Register';
 import NotFound from './pages/NotFound';
 
 // Account & admin areas are code-split so shoppers download less.
-const ForgotPassword = lazy(() => import('./pages/ForgotPassword'));
-const ResetPassword = lazy(() => import('./pages/ResetPassword'));
-const Checkout = lazy(() => import('./pages/Checkout'));
-const Wishlist = lazy(() => import('./pages/Wishlist'));
-const AccountLayout = lazy(() => import('./pages/account/AccountLayout'));
-const MyOrders = lazy(() => import('./pages/account/MyOrders'));
-const OrderDetail = lazy(() => import('./pages/account/OrderDetail'));
-const Profile = lazy(() => import('./pages/account/Profile'));
-const AdminLayout = lazy(() => import('./components/AdminLayout'));
-const Dashboard = lazy(() => import('./pages/admin/Dashboard'));
-const AdminProducts = lazy(() => import('./pages/admin/Products'));
-const ProductForm = lazy(() => import('./pages/admin/ProductForm'));
-const Categories = lazy(() => import('./pages/admin/Categories'));
-const AdminOrders = lazy(() => import('./pages/admin/Orders'));
-const AdminOrderDetail = lazy(() => import('./pages/admin/AdminOrderDetail'));
-const Users = lazy(() => import('./pages/admin/Users'));
-const Coupons = lazy(() => import('./pages/admin/Coupons'));
-const Questions = lazy(() => import('./pages/admin/Questions'));
+const ForgotPassword = lazyPage(() => import('./pages/ForgotPassword'));
+const ResetPassword = lazyPage(() => import('./pages/ResetPassword'));
+const Checkout = lazyPage(() => import('./pages/Checkout'));
+const Wishlist = lazyPage(() => import('./pages/Wishlist'));
+const AccountLayout = lazyPage(() => import('./pages/account/AccountLayout'));
+const MyOrders = lazyPage(() => import('./pages/account/MyOrders'));
+const OrderDetail = lazyPage(() => import('./pages/account/OrderDetail'));
+const Profile = lazyPage(() => import('./pages/account/Profile'));
+const AdminLayout = lazyPage(() => import('./components/AdminLayout'));
+const Dashboard = lazyPage(() => import('./pages/admin/Dashboard'));
+const AdminProducts = lazyPage(() => import('./pages/admin/Products'));
+const ProductForm = lazyPage(() => import('./pages/admin/ProductForm'));
+const Categories = lazyPage(() => import('./pages/admin/Categories'));
+const AdminOrders = lazyPage(() => import('./pages/admin/Orders'));
+const AdminOrderDetail = lazyPage(() => import('./pages/admin/AdminOrderDetail'));
+const Users = lazyPage(() => import('./pages/admin/Users'));
+const Coupons = lazyPage(() => import('./pages/admin/Coupons'));
+const Questions = lazyPage(() => import('./pages/admin/Questions'));
+
+// Resets the error screen when the user navigates to another page.
+function PageErrorBoundary({ children }) {
+  const { pathname } = useLocation();
+  return <ErrorBoundary resetKey={pathname}>{children}</ErrorBoundary>;
+}
 
 export default function App() {
   return (
@@ -44,6 +52,7 @@ export default function App() {
           <AuthProvider>
             <CartProvider>
               <WishlistProvider>
+                <PageErrorBoundary>
                 <Suspense fallback={<Spinner />}>
                   <Routes>
                     <Route path="/login" element={<Login />} />
@@ -81,6 +90,7 @@ export default function App() {
                     </Route>
                   </Routes>
                 </Suspense>
+                </PageErrorBoundary>
               </WishlistProvider>
             </CartProvider>
           </AuthProvider>
